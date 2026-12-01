@@ -2,10 +2,10 @@ computar
 mariposa
 elefante
 hermanos
-montañas
+montanas
 cocinero
 estrella
-teléfono
+telefono
 ciudades
 caminata
 profesor
@@ -17,4 +17,4 @@ lenguaje
 aventura
 tormenta
 cuaderno
-semáforo
+semaforo
