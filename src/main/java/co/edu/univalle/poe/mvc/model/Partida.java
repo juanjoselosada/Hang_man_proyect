@@ -101,22 +101,12 @@ public class Partida {
         return ResultadoJugada.FALLO;
     }
 
-    public String getPalabraEnmascarada() {
-        // StringBuilder es como un texto que se va armando pieza por pieza.
-        StringBuilder resultado = new StringBuilder();
+    public int getCantidadLetras() {
+        return letrasReveladas.length;
+    }
 
-        // Recorre cada casilla de la palabra, de la primera a la última.
-        for (int i = 0; i < letrasReveladas.length; i++) {
-            // Antes de cada casilla, excepto la primera, mete un espacio para separarlas.
-            if (i > 0) {
-                resultado.append(' ');
-            }
-            //Agrega el contenido de la casilla: '_' si está oculta, o la letra si ya se descubrió.
-            resultado.append(letrasReveladas[i]);
-        }
-
-        // Convierte el StringBuilder en un String normal para poder devolverlo.
-        return resultado.toString();
+    public char getLetraEn(int posicion) {
+        return letrasReveladas[posicion];
     }
 
     public int getIntentosRestantes() {
@@ -140,6 +130,6 @@ public class Partida {
         return jugador;
     }
 
-} /* Cierre clase Partida*/
+}
 
 
