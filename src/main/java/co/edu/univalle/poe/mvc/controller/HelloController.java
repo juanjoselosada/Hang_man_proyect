@@ -6,25 +6,4 @@ import javafx.scene.control.Label;
 
 public class HelloController {
 
-    @FXML
-    private Label titulo;
-
-    @FXML
-    public void cambiarTextoAHola(){
-        titulo.setText("Hola");
-    }
-
-    @FXML
-
-
-
-    @FXML
-    public void imprimirHola() {
-        System.out.println("Hola");
-    }
-
-    @FXML
-    public void imprimirChao() {
-        System.out.println("chao");
-    }
- }
+}
