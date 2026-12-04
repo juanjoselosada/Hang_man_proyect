@@ -1,15 +1,13 @@
 package co.edu.univalle.poe.mvc.model;
 
 public class Jugador {
-    private static final int LONGITUD_MAXIMA = 20;
 
     private final String nombre;
 
     public Jugador(String nombre) {
         if (!nombreValido(nombre)) {
             throw new IllegalArgumentException(
-                    "El nombre no puede estar vacío, tener más de " + LONGITUD_MAXIMA
-                            + " caracteres ni contener ','");
+                    "El nombre no puede estar vacío, tener más de 20 caracteres ni contener ';'");
         }
 
         this.nombre = nombre.trim();
@@ -22,7 +20,7 @@ public class Jugador {
 
         String limpio = nombre.trim();
 
-        if (limpio.isEmpty() || limpio.length() > LONGITUD_MAXIMA || limpio.contains(";")) {
+        if (limpio.isEmpty() || limpio.length() > 20 || limpio.contains(";")) {
             return false;}
 
         return true;

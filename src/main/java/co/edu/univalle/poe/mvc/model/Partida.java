@@ -2,8 +2,6 @@ package co.edu.univalle.poe.mvc.model;
 
 /*Este import es para poder usar el atributo letrasProbadas*/
 import java.util.Set;
-/*import que sirve para la clase letrasProbadas. Funciona para que
-no se puedan repetir letras, y saber cuales ya estan de forma sencilla*/
 import java.util.HashSet;
 
 public class Partida {
